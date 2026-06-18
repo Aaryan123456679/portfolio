@@ -6,6 +6,7 @@ import { ProjectsSection } from "@/components/projects-section"
 import { ExperienceSection } from "@/components/experience-section"
 import { EducationSection } from "@/components/education-section"
 import { CertificationsSection } from "@/components/certifications-section"
+import { WritingSection } from "@/components/writing-section"
 import { ResumeSection } from "@/components/resume-section"
 import { ContactSection, SiteFooter } from "@/components/contact-section"
 
@@ -20,6 +21,7 @@ export default function Page() {
       <ExperienceSection />
       <EducationSection />
       <CertificationsSection />
+      <WritingSection />
       <ResumeSection />
       <ContactSection />
       <SiteFooter />

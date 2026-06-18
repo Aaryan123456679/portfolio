@@ -152,9 +152,9 @@ export function HeroSection() {
           className="mt-14 grid grid-cols-3 gap-4 border-t border-border/30 pt-10 sm:gap-8"
         >
           {[
-            { value: "4+", label: "Systems Built" },
+            { value: "5+", label: "Projects Built" },
             { value: "3+", label: "Internships" },
-            { value: "5+", label: "Certs & Awards" },
+            { value: "700+", label: "DSA Problems" },
           ].map((stat) => (
             <div key={stat.label} className="text-center">
               <div className="text-2xl font-semibold text-gradient-gold sm:text-3xl">{stat.value}</div>

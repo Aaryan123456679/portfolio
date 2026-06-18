@@ -15,9 +15,9 @@ export const education: Education[] = [
     field: "Computer Science & Engineering",
     duration: "Nov 2022 – Present",
     location: "New Delhi, India",
-    cgpa: "8.61",
+    cgpa: "8.53",
     highlights: [
-      "CGPA: 8.61 — consistently strong academic performance in CS fundamentals",
+      "CGPA: 8.53 — consistently strong academic performance in CS fundamentals",
       "Vice President of IEEE NSUT Chapter — led 200+ members across 5 technical verticals",
       "Active in competitive programming, systems projects, and AI research initiatives",
     ],
