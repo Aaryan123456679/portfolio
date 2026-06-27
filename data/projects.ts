@@ -19,6 +19,36 @@ const GITHUB = "https://github.com/Aaryan123456679"
 
 export const projects: Project[] = [
   {
+  id: "aqueduct",
+  name: "Aqueduct",
+  blurb: "A distributed durable task queue and scheduling engine built on PostgreSQL — no Redis, RabbitMQ, or external coordination required.",
+  description:
+    "Aqueduct is a distributed task queue and scheduler built in Go using PostgreSQL as the sole coordination layer. It leverages SELECT ... FOR UPDATE SKIP LOCKED, lease-based dispatch, heartbeat recovery, and atomic cron claims to guarantee durable execution without Redis or RabbitMQ. Validated through chaos testing with real SIGKILL failures, it achieved zero job loss across 100k jobs while scaling dispatch throughput to 686 jobs/sec.",
+  technologies: ["Go", "PostgreSQL", "pgx", "chi", "Prometheus", "Next.js", "React", "TypeScript"],
+  challenges: [
+    "Guaranteeing no job loss despite worker crashes using only PostgreSQL transactional guarantees",
+    "Implementing lease recovery and exactly-once cron execution without external coordination services",
+    "Validating correctness through chaos tests using real SIGKILL process failures across multiple replicas",
+  ],
+  impact: "Processed 100k jobs with zero loss across 117 random SIGKILL failures, scaling dispatch from 557→686 jobs/sec with just 0.10% redelivery overhead.",
+  features: [
+    "Distributed dispatcher using SKIP LOCKED with lease-based execution and heartbeat recovery",
+    "Exactly-once cron scheduling through atomic conditional claims backed entirely by PostgreSQL",
+    "Chaos-testing harness running real OS processes with random SIGKILL fault injection",
+    "Production dashboard with Prometheus metrics, live scheduling, and throughput monitoring",
+  ],
+  decisions: [
+    "Used PostgreSQL as the coordination layer instead of Redis, RabbitMQ, or ZooKeeper",
+    "Relied on transactional row locking rather than application-level distributed locks",
+    "Validated reliability using real process failures instead of simulated crash scenarios",
+  ],
+  github: "https://github.com/Aaryan123456679/Aqueduct",
+  demo: "https://aqueduct-blue.vercel.app",
+  category: "Distributed Systems",
+  year: "2026",
+  image: "/projects/project-7.png",
+},
+  {
     id: "contextos",
     name: "ContextOS",
     blurb: "A learned context selection policy that beats SOTA token compression — outperforms LLMLingua-2 at every reduction level.",
