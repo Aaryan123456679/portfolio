@@ -1,7 +1,7 @@
 "use client"
 
 import dynamic from "next/dynamic"
-import { motion, useScroll, useTransform } from "framer-motion"
+import { motion, useScroll, useTransform, type Variants } from "framer-motion"
 import { ArrowDown, Sparkles } from "lucide-react"
 import { GithubIcon, LinkedinIcon } from "@/components/icons"
 import { useRef } from "react"
@@ -11,11 +11,11 @@ const HeroScene = dynamic(() => import("@/components/hero-scene").then((m) => m.
   ssr: false,
 })
 
-const container = {
+const container: Variants = {
   hidden: {},
   visible: { transition: { staggerChildren: 0.08, delayChildren: 0.2 } },
 }
-const item = {
+const item: Variants = {
   hidden: { opacity: 0, y: 32, filter: "blur(8px)" },
   visible: { opacity: 1, y: 0, filter: "blur(0px)", transition: { duration: 0.7, ease: [0.21, 0.47, 0.32, 0.98] } },
 }
